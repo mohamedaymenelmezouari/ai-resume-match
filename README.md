@@ -42,5 +42,5 @@ Streamlit UI (scores / gaps / rewrites / action plan)
 
 ## Notes
 
-- CV text is sent only to the Perplexity API for analysis; nothing is stored.
+- CV text is sent only to the AI API for analysis; nothing is stored.
 - Only the first 3 000 characters of the CV and 2 000 of the JD are sent (cost/latency optimisation).
